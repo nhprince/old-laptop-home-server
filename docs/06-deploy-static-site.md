@@ -53,7 +53,7 @@ If the site directory shown by CloudPanel is not the path above, use the actual 
 
 First clone or download this public repository on your Windows PC.
 
-**Where:** Windows PowerShell, from the folder containing the cloned repository.
+**Where:** Windows PowerShell, from the parent directory that contains the cloned repository folder named `old-laptop-home-server`.
 
 ~~~powershell
 scp .\old-laptop-home-server\example-website\index.html .\old-laptop-home-server\example-website\styles.css .\old-laptop-home-server\example-website\script.js SITE_USER@SERVER_IP:/home/SITE_USER/htdocs/YOUR_DOMAIN/
