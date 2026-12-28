@@ -73,6 +73,10 @@ In this project, you will install Ubuntu Server, connect over SSH, deploy a stat
 | 09 | [Security & maintenance](docs/09-security-maintenance.md) | Keep the server safe and running |
 | 10 | [Troubleshooting](docs/10-troubleshooting.md) | Diagnose common problems |
 
+## Copy-and-paste command reference
+
+The **[COMMANDS.md](COMMANDS.md)** page gathers the common commands in execution order, with clear labels for Windows and Ubuntu. The chapter guides remain the source of detailed explanations and expected results.
+
 ## Before you begin
 
 | Item | Recommendation |
@@ -132,6 +136,7 @@ The instructions and version-specific details were reviewed against the official
 ## Repository map
 
 - `docs/` — step-by-step beginner guides.
+- `COMMANDS.md` — consolidated copy-and-paste command reference.
 - `commands/` — small, read-only diagnostic helpers.
 - `example-website/` — the site you will deploy.
 - `assets/` — diagrams and visual assets.
