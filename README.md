@@ -119,7 +119,7 @@ CloudPanel currently lists Ubuntu 24.04 among its supported operating systems an
 
 ## How commands are labelled
 
-Every command block identifies where it belongs:
+For a consolidated, copy-and-paste sequence, use the **[Command reference](COMMANDS.md)**. Every command block in the chapter guides also identifies where it belongs:
 
 - **Run on the Ubuntu server** — type it in the laptop's local terminal or an SSH session.
 - **Run on Windows** — type it in PowerShell or Windows Terminal on your admin PC.
@@ -137,6 +137,7 @@ The instructions and version-specific details were reviewed against the official
 
 - `docs/` — step-by-step beginner guides.
 - `COMMANDS.md` — consolidated copy-and-paste command reference.
+- `COMMANDS.md` — consolidated command reference for the main setup.
 - `commands/` — small, read-only diagnostic helpers.
 - `example-website/` — the site you will deploy.
 - `assets/` — diagrams and visual assets.
