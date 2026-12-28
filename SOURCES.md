@@ -34,6 +34,7 @@ The CloudPanel installer checksum in <code>docs/05-install-cloudpanel.md</code> 
 - [Tunnel overview](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)
 - [Get started](https://developers.cloudflare.com/tunnel/get-started/)
 - [Published application protocols](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/routing-to-tunnel/protocols/)
+- [Tunnel origin parameters (HTTP Host Header, Origin Server Name, CA Pool)](https://developers.cloudflare.com/tunnel/reference/origin-parameters/)
 - [Troubleshoot HTTPS origins](https://developers.cloudflare.com/tunnel/troubleshooting/https-origins/)
 - [Tunnel common errors](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/troubleshoot-tunnels/common-errors/)
 - [Origin CA](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/)
