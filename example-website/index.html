@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="A tiny website served from a home server built from an old laptop.">
+  <title>Home server — online</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <main class="shell">
+    <nav class="nav">
+      <a class="brand" href="#" aria-label="Home server home">
+        <span class="brand-mark">H</span>
+        <span>HOME<span class="brand-muted">SERVER</span></span>
+      </a>
+      <span class="status"><span class="status-dot"></span> ONLINE</span>
+    </nav>
+    <section class="hero">
+      <p class="eyebrow"><span></span> A SMALL PROJECT WITH A BIG SECOND LIFE</p>
+      <h1>This website lives<br>on an <em>old laptop.</em></h1>
+      <p class="intro">No rented VPS for this demo. Just a spare computer, Linux, a little networking, and the joy of figuring things out.</p>
+      <div class="actions">
+        <a class="button button-primary" href="https://github.com/nhprince/old-laptop-home-server" target="_blank" rel="noreferrer">Explore the build <span aria-hidden="true">↗</span></a>
+        <button class="button button-quiet" id="details-button" type="button">Show server details <span aria-hidden="true">↓</span></button>
+      </div>
+    </section>
+    <section class="stats" aria-label="Project facts">
+      <article><span class="stat-label">OPERATING SYSTEM</span><strong>Ubuntu Server</strong><span class="stat-note">24.04 LTS</span></article>
+      <article><span class="stat-label">HOSTING PANEL</span><strong>CloudPanel</strong><span class="stat-note">Static HTML site</span></article>
+      <article><span class="stat-label">PUBLIC ROUTE</span><strong>Cloudflare</strong><span class="stat-note">Tunnel connection</span></article>
+    </section>
+    <section class="details" id="server-details" hidden>
+      <div>
+        <span class="stat-label">THE IDEA</span>
+        <p>A server is simply a computer that provides a service to other devices. This laptop responds to requests and sends this page back to your browser.</p>
+      </div>
+      <div class="terminal" aria-label="Example terminal output">
+        <div class="terminal-top"><i></i><i></i><i></i><span>home-server — ssh</span></div>
+        <pre><b>$</b> hostname
+home-server
+<b>$</b> systemctl is-active ssh
+<span>active</span>
+<b>$</b> echo "hello, internet"
+hello, internet<span class="cursor">_</span></pre>
+      </div>
+    </section>
+    <footer class="footer">
+      <span>BUILT TO LEARN, NOT TO FLEX.</span>
+      <span>BUILD · EXPERIMENT · LEARN</span>
+    </footer>
+  </main>
+</body>
+</html>
