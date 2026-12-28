@@ -119,16 +119,17 @@ https://127.0.0.1:443
 
 This assumes CloudPanel's web server listens on local port 443 on the same laptop where <code>cloudflared</code> is installed.
 
-6. Expand **Additional application settings → TLS**.
-7. Set **Origin Server Name** to the hostname on the CloudPanel certificate, e.g. <code>home.example.com</code>.
-8. Set **CA Pool** to:
+6. Expand **Additional application settings → HTTP**. Set **HTTP Host Header** to the public site hostname, e.g. <code>home.example.com</code>. This tells CloudPanel which virtual host should receive the request.
+7. Expand **Additional application settings → TLS**.
+8. Set **Origin Server Name** to the hostname on the CloudPanel certificate, e.g. <code>home.example.com</code>.
+9. Set **CA Pool** to:
 
 ~~~text
 /etc/cloudflared/certs/cloudflare-origin-ca.pem
 ~~~
 
-9. Keep **Disable TLS certificate verification** turned **OFF**.
-10. Save the route.
+10. Keep **Disable TLS certificate verification** turned **OFF**.
+11. Save the route.
 
 The route uses HTTPS to the local origin. This avoids the common loop where an HTTP origin redirects every request to HTTPS.
 
