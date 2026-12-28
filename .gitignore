@@ -1,0 +1,28 @@
+# Secrets and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+cloudflared/
+*.json.credentials
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local exports / recordings
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
