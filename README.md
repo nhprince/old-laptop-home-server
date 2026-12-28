@@ -138,8 +138,10 @@ The instructions and version-specific details were reviewed against the official
 - `docs/` — step-by-step beginner guides.
 - `COMMANDS.md` — consolidated copy-and-paste command reference.
 - `COMMANDS.md` — consolidated command reference for the main setup.
+- `ARCHITECTURE.md` — public website and private administration paths.
 - `commands/` — small, read-only diagnostic helpers.
-- `example-website/` — the site you will deploy.
+- `example-website/` — the site you will deploy, with its own upload notes.
+- `.github/workflows/` — lightweight validation of shell-script syntax and sample-site files.
 - `assets/` — diagrams and visual assets.
 - `video/` — recording checklist and chapter planning.
 - [Sources & version notes](SOURCES.md) — official documentation and review date.
