@@ -1,0 +1,37 @@
+name: Project quality
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate helper scripts and sample site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check shell syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          for script in commands/*.sh; do
+            echo "Checking $script"
+            bash -n "$script"
+          done
+
+      - name: Check sample website files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s example-website/index.html
+          test -s example-website/styles.css
+          test -s example-website/script.js
+
+      - name: Check whitespace errors
+        run: git diff --check
